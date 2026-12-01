@@ -67,7 +67,25 @@ Protect integrity by understanding the task’s collaboration and tool-use rules
 - **Reading:** preview headings and learning goals, ask questions, read actively, then summarize or test recall. Annotate selectively instead of highlighting everything.
 - Maintain sleep, hydration, movement and rest. They support attention and memory; an all-night session often undermines performance.
 
-## 5. Examination technique
+## 5. ICT for academic study
+
+**Information and communications technology (ICT)** means digital devices, software and networks used to create, process, store and share information. For study, ICT can support research, writing, calculations, presentations, communication and access to learning resources.
+
+### Basic concepts
+- **Hardware** is the physical equipment (for example, a computer, keyboard, screen, printer or phone). **Software** is the set of programs/instructions that make a device perform tasks. An **operating system** (OS) manages the device’s resources and provides the basic environment for applications. An **application** is a program for a user task, such as word processing, spreadsheets, presentations or browsing.
+- **Input** enters data (keyboard, microphone); **processing** transforms it (processor and software); **output** presents results (screen, speakers, printer); **storage** keeps data for later use (drive, memory card or approved cloud storage). A network connects devices to exchange information. The internet is a global network; the web is one service accessed over it using browsers and web pages.
+- A **file** is a named unit of saved information; a **folder** helps organize files. A file extension (such as `.docx`, `.pdf`, `.xlsx` or `.pptx`) often indicates its format and the type of application that can open it. Save work with clear names, sensible folders and useful dates or versions. Use formats requested for submission and check that exported files display correctly.
+- A **web browser** opens web pages; a **search engine** helps find pages and other resources. Search results are not automatically reliable or scholarly. Check the author, evidence, date, purpose and relevance; distinguish sponsored results and opinion from evidence-based sources.
+- A **database** is an organized collection of searchable records. A scholarly database may index articles and link to full text; it is different from both a library catalogue and a general web search engine.
+
+### Using ICT safely and responsibly
+- Use strong, unique passwords and multi-factor authentication where available; never share passwords or verification codes. Lock devices when unattended, install updates, and use approved security tools. Treat unexpected links, attachments and requests for credentials cautiously; verify the sender through a trusted channel.
+- Protect personal and research data. Use privacy settings, collect/share only what is appropriate, and follow institutional rules for confidential information. Use approved storage and keep a separate backup of important work; confirm that files can be restored. Cloud storage is convenient but still requires account security and sensible sharing permissions.
+- Save source details as you research and cite digital material just like print material. Respect copyright, licenses and access terms; do not assume online content is free to copy or redistribute. Use permitted software and assistive/accessibility features when helpful.
+- Write clear, respectful academic emails: use a meaningful subject, identify the course or context, state the request briefly, check attachments and recipient, and proofread. Do not send sensitive information unnecessarily.
+- ICT tools can support learning, but confirm the rules for any software or AI assistance on an assignment or assessment. Check outputs against trustworthy sources; never present fabricated digital content or unverified generated claims as established facts.
+
+## 6. Examination technique
 
 ### Before the assessment
 Know the confirmed date, venue or access instructions, allowed materials and any rules from official course communications. Gather permitted items early. Review through active recall, spaced practice and timed practice appropriate to the assessment—not through assumptions about a particular paper format.
@@ -89,6 +107,8 @@ Know the confirmed date, venue or access instructions, allowed materials and any
 - Cite borrowed ideas and exact wording. A quotation needs quotation treatment; paraphrased or summarized ideas still need citation.
 - A reference list gives full details for works cited; use the required citation style consistently.
 - Do not fabricate, falsify, plagiarize, collude without authorization or use prohibited assistance/materials.
+- Hardware is physical equipment; software is programs/instructions; an OS manages device resources; applications perform user tasks.
+- Keep clear file names, save in the required format, back up important work, protect account credentials and check digital sources before relying on them.
 - For durable learning, favor retrieval practice, spaced review, feedback and explaining ideas over passive rereading alone.
 - In an assessment: follow instructions, interpret command words, manage time, answer the prompt, and review before submitting.
 
@@ -100,8 +120,9 @@ These are useful general academic-skills topics to review, not predictions about
 - Citation, reference list versus bibliography, paraphrase versus quotation, and common reference elements.
 - Plagiarism, collusion, fabrication, falsification, cheating and ways to maintain academic integrity.
 - Goal setting, time planning, note-making, active reading, retrieval practice, spacing and feedback.
+- Hardware, software, operating systems, applications, file management, networks, browsers, search engines and databases.
+- ICT security, privacy, backups, responsible communication, digital source evaluation and responsible tool use.
 - Understanding command words, planning an answer, allocating time and checking work.
-- Responsible use of digital information and ICT for research, communication and study.
 
 ## Practice questions with brief model answers
 
@@ -132,5 +153,5 @@ These are useful general academic-skills topics to review, not predictions about
 9. **What is the difference between “describe” and “evaluate” in an assessment prompt?**  
    **Model answer:** Describe means report relevant features; evaluate means judge merits or limitations using reasons, criteria or evidence.
 
-10. **List three useful actions to take during an examination or other timed assessment.**  
-    **Model answer:** Read instructions; plan and allocate time; answer the precise prompt; show a clear method where appropriate; move on if stuck and return; review before submission. Any three are acceptable.
+10. **State three precautions for using ICT in academic study.**  
+    **Model answer:** Protect passwords and verification codes; back up important files; evaluate digital sources; save source details for citation; follow privacy, copyright and tool-use rules. Any three are acceptable.
